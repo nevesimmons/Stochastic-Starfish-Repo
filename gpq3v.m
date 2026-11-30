@@ -1,14 +1,14 @@
 % task 3: stability of euler maruyama for f(X) = -theta*X, g(X) = c
 % plots the variance of X at time T against the time step dt
 
-theta = 1;
+theta = 1;            % parameters
 c = 0.5;
 X0 = 0;
 M = 2000;                 % num of paths
 dt_values = [1.0 1.5 1.8 1.9 1.95 1.98 2.0 2.02 2.05 2.1 2.2 2.5];
 T_values = [50 500];
 
-V = zeros(length(T_values), length(dt_values));
+V = zeros(length(T_values), length(dt_values));         % stores variance for each T and dt
 
 figure;
 theme(gcf, "light");
