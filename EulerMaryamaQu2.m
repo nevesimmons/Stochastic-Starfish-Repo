@@ -23,7 +23,7 @@ figure;
 plot(t, X, 'b');
 xlabel('Time t');
 ylabel('X(t)');
-title('Euler-Maryama Simulation for f(X) = -\theta X, g(X) = c');
+set(gca, "FontSize",20);
 
 
 X_no_drift = zeros(1, N+1);
@@ -37,4 +37,4 @@ figure;
 plot(t, X_no_drift, 'b');
 xlabel('Time t');
 ylabel('X(t)');
-title('Euler-Maruyama Simulation for f(X) = 0, g(X) = c');
+set(gca, "FontSize",20);
