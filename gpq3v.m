@@ -51,3 +51,4 @@ results = table(dt_values', V(1, :)', V(2, :)', ...
 disp(results)
 
 exportgraphics(gcf, 'gpq3v.eps', 'ContentType', 'vector');
+set(gca,"FontSize",15);
