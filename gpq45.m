@@ -51,6 +51,7 @@ for k = 1:3
     plot(t,x(:,k),':','LineWidth',3,'Color',colours(idx(k),:));
 end
 
+%this file doesnt actually add on a colorbar I had to do it manually but it does set the limits of the colour bar and the colours
 colormap(colours);
 clim([min(xopts) max(xopts)]);
 
