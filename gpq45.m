@@ -55,4 +55,4 @@ end
 colormap(colours);
 clim([min(xopts) max(xopts)]);
 
-set(gca, 'FontSize', 15);
+set(gca, 'FontSize', 30);
