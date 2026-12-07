@@ -30,4 +30,4 @@ end
 xlabel('time');
 ylabel('x(t)');
 legend(compose('c = %.2f', copts), 'Location', 'best');
-set(gca,'FontSize',20);
+set(gca,'FontSize',30);
