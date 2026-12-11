@@ -22,7 +22,6 @@ for i = 1:length(xopts)
         %Adapted from [1]
         Winc = sum(dW((j-1)+1:j));
         xj = xj + (xj-xj^3)*dt + c*Winc;
-        disp(xj) 
         xlist(:,j+1) = xj;
     end
     plot(tlist,xlist,'LineWidth',2,'Color',colours(i,:))
